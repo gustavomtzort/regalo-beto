@@ -1,0 +1,7 @@
+Fotos de la página:
+
+  foto1.png — Cineteca (foto principal, grande)
+  foto2.png — Bosque
+  foto3.png — Noche / festival
+
+Para cambiar una foto, sustituye el archivo manteniendo el mismo nombre.
